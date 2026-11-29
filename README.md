@@ -16,5 +16,3 @@ python experiment.py ethz-course-2026/hw3_imitation_learning/so101_gym/assets/so
 ```
 
 This is a single-object, calibrated-camera experiment using a known cube height and simple color segmentation. The data and code are for simulation.
-
-**Status:** Implemented. No experiment results are included.
